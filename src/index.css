@@ -1011,23 +1011,21 @@ img {
   font-size: 15px;
 }
 
+/* ═══════════════════════════════════════
+   TABLET  (max 980 px)
+═══════════════════════════════════════ */
 @media (max-width: 980px) {
-  .hero-grid,
-  .courses-grid,
-  .plans-grid,
-  .testimonials-grid,
-  .footer-grid {
-    grid-template-columns: 1fr;
+  .container {
+    padding: 0 20px;
   }
 
-  .steps-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  /* Header */
+  .header-inner {
+    height: 72px;
   }
 
-  .cta-banner {
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 40px 28px;
+  .brand-wordmark {
+    font-size: 26px;
   }
 
   .nav-links,
@@ -1038,20 +1036,231 @@ img {
   .mobile-menu-btn {
     display: inline-flex;
   }
+
+  /* Hero */
+  .hero-section {
+    padding: 36px 0 56px;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .hero-title {
+    font-size: clamp(28px, 5vw, 40px);
+  }
+
+  .hero-subtitle {
+    font-size: 16px;
+    max-width: 100%;
+  }
+
+  .hero-collage {
+    justify-content: center;
+    max-width: 480px;
+    margin: 0 auto;
+  }
+
+  /* Courses */
+  .courses-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Steps */
+  .steps-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  /* Plans */
+  .plans-grid {
+    grid-template-columns: 1fr;
+    max-width: 480px;
+    margin: 0 auto;
+  }
+
+  /* Testimonials */
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* CTA Banner */
+  .cta-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 36px 28px;
+    gap: 24px;
+    border-radius: 24px;
+  }
+
+  .cta-banner h2 {
+    font-size: clamp(22px, 4vw, 30px);
+  }
+
+  /* Footer */
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+  }
+
+  .footer-grid > div:first-child {
+    grid-column: 1 / -1;
+  }
 }
 
+/* ═══════════════════════════════════════
+   MOBILE  (max 600 px)
+═══════════════════════════════════════ */
 @media (max-width: 600px) {
+  /* General */
+  .section {
+    padding: 60px 0;
+  }
+
+  .section-title {
+    font-size: clamp(24px, 6vw, 32px);
+  }
+
+  /* Header */
+  .header-inner {
+    height: 64px;
+  }
+
+  .brand-wordmark {
+    font-size: 22px;
+  }
+
+  /* Hero */
+  .hero-section {
+    padding: 24px 0 44px;
+  }
+
+  .hero-title {
+    font-size: clamp(24px, 7vw, 34px);
+    letter-spacing: 1.5px;
+  }
+
+  .hero-sparkle-inline img {
+    width: 36px;
+    height: 36px;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .hero-actions .btn-pill {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .creators-bar {
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .creator-avatar-wrap {
+    width: 72px;
+    height: 72px;
+  }
+
+  .creators-divider {
+    display: none;
+  }
+
+  /* Hero Collage */
+  .hero-collage {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    max-width: 340px;
+  }
+
+  .collage-sparkle {
+    display: none;
+  }
+
+  /* Track filter pills — wrap nicely */
+  .track-filters {
+    gap: 8px;
+  }
+
+  .filter-pill {
+    font-size: 13px;
+    padding: 8px 14px;
+  }
+
+  /* Course cards */
+  .course-card {
+    padding: 22px 18px;
+  }
+
+  .course-title {
+    font-size: 20px;
+  }
+
+  /* Steps */
   .steps-grid {
     grid-template-columns: 1fr;
   }
 
-  .hero-collage {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 12px;
+  /* Plans */
+  .plans-grid {
+    max-width: 100%;
   }
 
-  .creator-avatar-wrap {
-    width: 80px;
-    height: 80px;
+  .plan-card {
+    padding: 26px 20px;
+  }
+
+  .plan-amount {
+    font-size: 32px;
+  }
+
+  /* Testimonials */
+  .testimonial-card {
+    padding: 22px 18px;
+  }
+
+  /* FAQ */
+  .faq-question {
+    font-size: 15px;
+    padding: 18px 20px;
+  }
+
+  .faq-answer {
+    padding: 0 20px 18px;
+    font-size: 14.5px;
+  }
+
+  /* Contact form */
+  .form-field input,
+  .form-field select,
+  .form-field textarea {
+    font-size: 16px; /* prevents iOS zoom */
+  }
+
+  /* Modal */
+  .modal-card {
+    padding: 24px 20px;
+    border-radius: 20px;
+  }
+
+  /* Footer */
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    font-size: 13px;
+  }
+
+  /* Newsletter form */
+  .newsletter-form {
+    flex-direction: column;
   }
 }
