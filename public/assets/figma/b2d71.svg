@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Play">
+<foreignObject x="-300" y="-300" width="660" height="660"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(150px);clip-path:url(#bgblur_0_0_7_clip_path);height:100%;width:100%"></div></foreignObject><circle id="Ellipse 207" opacity="0.6" data-figma-bg-blur-radius="300" cx="30" cy="30" r="30" fill="white"/>
+<path id="Vector" d="M23.152 41.0642C22.5066 41.462 21.8528 41.4846 21.1906 41.1321C20.5297 40.7809 20.1992 40.2381 20.1992 39.5037V20.5024C20.1992 19.768 20.5297 19.2246 21.1906 18.8721C21.8528 18.5208 22.5066 18.5441 23.152 18.9419L38.9327 28.4425C39.5136 28.8097 39.8041 29.3299 39.8041 30.003C39.8041 30.6762 39.5136 31.1964 38.9327 31.5635L23.152 41.0642Z" fill="black"/>
+</g>
+<defs>
+<clipPath id="bgblur_0_0_7_clip_path" transform="translate(300 300)"><circle cx="30" cy="30" r="30"/>
+</clipPath></defs>
+</svg>
