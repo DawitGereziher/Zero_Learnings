@@ -40,17 +40,17 @@ export default function HeroSection({ t, onOpenVideo, onOpenEnroll }) {
             <div className="creators-avatars">
               <div className="creator-avatar-wrap">
                 <div className="creator-avatar-ring creator-avatar-ring--cyan">
-                  <img src="/assets/figma/80ed2.png" alt="Young game developer" />
+                  <img src="/assets/download.jpg" alt="African student learning online" />
                 </div>
               </div>
               <div className="creator-avatar-wrap">
                 <div className="creator-avatar-ring creator-avatar-ring--yellow">
-                  <img src="/assets/figma/d3839.png" alt="Web development student" />
+                  <img src="/assets/download (1).jpg" alt="African student learning online" />
                 </div>
               </div>
               <div className="creator-avatar-wrap">
                 <div className="creator-avatar-ring creator-avatar-ring--blue">
-                  <img src="/assets/figma/7efd0.png" alt="Cybersecurity learner" />
+                  <img src="/assets/figma/7efd0.png" alt="Online coding student" />
                 </div>
               </div>
             </div>

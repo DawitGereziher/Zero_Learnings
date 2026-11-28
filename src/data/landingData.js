@@ -224,7 +224,7 @@ export const TRANSLATIONS = {
         {
           name: 'Liam Carter',
           role: 'GameDev Online Class',
-          avatar: '/assets/figma/80ed2.png',
+          avatar: '/assets/testimonials/ethiopian-man-1.jpg',
           bg: '#00a5e3',
           quote:
             'Learning from home made it easy to stay consistent. My instructor walked me through every step of building my first 2D game.',
@@ -232,7 +232,7 @@ export const TRANSLATIONS = {
         {
           name: 'Maya Lin',
           role: 'Ethical Hacking & Web Online',
-          avatar: '/assets/figma/d3839.png',
+          avatar: '/assets/testimonials/ethiopian-man-2.jpg',
           bg: '#fddf2f',
           quote:
             'I could pick evening hours after school and join right from my laptop. The live explanations made everything click.',
@@ -240,7 +240,7 @@ export const TRANSLATIONS = {
         {
           name: 'Daniel Brooks',
           role: 'Parent • Basic IT → Web Dev',
-          avatar: '/assets/figma/7efd0.png',
+          avatar: '/assets/testimonials/ethiopian-man-3.jpg',
           bg: '#a2bf00',
           quote:
             'No commuting across town—my son learns Basic IT and coding safely from our living room at a time that works for our family.',
@@ -346,7 +346,7 @@ export const TRANSLATIONS = {
       titleMid: 'የኦንላይን ትምህርት',
       titleEnd: 'ይጀምሩ።',
       subtitlePre: '100% በቀጥታ በኦንላይን የሚሰጡ የ',
-      subtitleTracks: 'ጌም ልማት (GameDev)፣ ኤቲካል ሃኪንግ፣ ዌብ ልማት እና መሰረታዊ አይቲ (Basic IT)',
+      subtitleTracks: 'ጌም ዴቬሎፕመንት፣ ኤቲካል ሃኪንግ፣ ዌብ ዴቬሎፕመንት እና መሰረታዊ አይቲ',
       subtitlePost: ' ትምህርቶች — ከቤትዎ ወይም ከሚመችዎት ቦታ ሆነው በሚመችዎት ሰዓት ይማሩ።',
       knowMore: 'አሁን ይመዝገቡ',
       trySandbox: 'ኮርሶችን ይመልከቱ',
@@ -355,7 +355,7 @@ export const TRANSLATIONS = {
       creatorsSub1: 'በሚመችዎት ሰዓትና',
       creatorsSub2: 'ቦታ ',
       creatorsBold: 'ይማሩ',
-      video1Title: 'የቀጥታ ኦንላይን የጌም እና ዌብ ልማት ክፍሎች',
+      video1Title: 'የቀጥታ ኦንላይን የጌም እና ዌብ ዴቬሎፕመንት ክፍሎች',
       video1Desc: 'ከቤትዎ ሆነው ከአሰልጣኝ ጋር በቀጥታ በኦንላይን ጌሞችን እና ድረ-ገጾችን መገንባት ይማሩ።',
       video2Title: 'የኦንላይን ኤቲካል ሃኪንግ እና መሰረታዊ አይቲ ክፍሎች',
       video2Desc: 'በራስዎ ፍጥነት እና በሚመችዎት የጊዜ ሰሌዳ ከግል ድጋፍ ጋር በኦንላይን ይማሩ።',
@@ -369,9 +369,9 @@ export const TRANSLATIONS = {
       desc: 'ሁሉም ትምህርቶች 100% በኦንላይን ይሰጣሉ። የሚፈልጉትን ዘርፍ ይምረጡና ከቤትዎ በሚመችዎት ሰዓት ይማሩ።',
       filters: [
         { key: 'All', label: 'ሁሉም' },
-        { key: 'GameDev', label: 'ጌም ልማት' },
+        { key: 'GameDev', label: 'ጌም ዴቬሎፕመንት' },
         { key: 'Ethical Hacking', label: 'ኤቲካል ሃኪንግ' },
-        { key: 'Web Dev', label: 'ዌብ ልማት' },
+        { key: 'Web Dev', label: 'ዌብ ዴቬሎፕመንት' },
         { key: 'Basic IT', label: 'መሰረታዊ አይቲ' },
       ],
       viewSyllabus: 'ዝርዝር ይመልከቱ',
@@ -380,7 +380,7 @@ export const TRANSLATIONS = {
       {
         id: 'gamedev',
         category: 'GameDev',
-        title: 'ጌም ልማት (GameDev)',
+        title: 'ጌም ዴቬሎፕመንት',
         badge: 'የቀጥታ ኦንላይን ክፍል',
         color: '#fe602f',
         duration: 'ተለዋዋጭ ሰዓት',
@@ -416,7 +416,7 @@ export const TRANSLATIONS = {
       {
         id: 'web',
         category: 'Web Dev',
-        title: 'ዌብ ልማት (Web Dev)',
+        title: 'ዌብ ዴቬሎፕመንት',
         badge: 'የቀጥታ ኦንላይን ክፍል',
         color: '#00a5e3',
         duration: 'ተለዋዋጭ ሰዓት',
@@ -463,7 +463,7 @@ export const TRANSLATIONS = {
           step: '01',
           color: '#fe602f',
           title: 'በኦንላይን ይመዝገቡ',
-          desc: 'አጭሩን የምዝገባ ቅጽ ይሙሉ እና ጌም ልማት፣ ሃኪንግ፣ ዌብ ወይም መሰረታዊ አይቲ ይምረጡ።',
+          desc: 'አጭሩን የምዝገባ ቅጽ ይሙሉ እና ጌም ዴቬሎፕመንት፣ ሃኪንግ፣ ዌብ ዴቬሎፕመንት ወይም መሰረታዊ አይቲ ይምረጡ።',
         },
         {
           step: '02',
@@ -506,7 +506,7 @@ export const TRANSLATIONS = {
           featured: false,
           features: [
             '100% በቀጥታ በኦንላይን ከአሰልጣኝ ጋር',
-            'ጌም ልማት፣ ሃኪንግ፣ ዌብ ወይም መሰረታዊ አይቲ',
+            'ጌም ዴቬሎፕመንት፣ ሃኪንግ፣ ዌብ ዴቬሎፕመንት ወይም መሰረታዊ አይቲ',
             'ከቤትዎ ሆነው በቡድን ሰዓት ይማሩ',
             'ቀጥታ የጥያቄና መልስ እና ተግባራዊ ልምምድ',
           ],
@@ -549,8 +549,8 @@ export const TRANSLATIONS = {
       items: [
         {
           name: 'ሊያም ካርተር',
-          role: 'የጌም ልማት ኦንላይን ክፍል',
-          avatar: '/assets/figma/80ed2.png',
+          role: 'የጌም ዴቬሎፕመንት ኦንላይን ክፍል',
+          avatar: '/assets/testimonials/ethiopian-man-1.jpg',
           bg: '#00a5e3',
           quote:
             'ከቤት ሆኖ መማር በትምህርቴ ላይ እንዳተኩር ረድቶኛል። አሰልጣኜ የመጀመሪያውን 2D ጌም እስክሰራ ድረስ እያንዳንዱን እርምጃ አሳይቶኛል።',
@@ -558,15 +558,15 @@ export const TRANSLATIONS = {
         {
           name: 'ማያ ሊን',
           role: 'ኤቲካል ሃኪንግ እና ዌብ ኦንላይን',
-          avatar: '/assets/figma/d3839.png',
+          avatar: '/assets/testimonials/ethiopian-man-2.jpg',
           bg: '#fddf2f',
           quote:
             'ከትምህርት ቤት በኋላ የምሽት ሰዓት መርጬ በቀጥታ ከላፕቶፔ መማር ችያለሁ። የቀጥታ ማብራሪያዎቹ ሁሉንም ነገር ቀላል አድርገውታል።',
         },
         {
           name: 'ዳንኤል ብሩክስ',
-          role: 'ወላጅ • መሰረታዊ አይቲ → ዌብ ልማት',
-          avatar: '/assets/figma/7efd0.png',
+          role: 'ወላጅ • መሰረታዊ አይቲ → ዌብ ዴቬሎፕመንት',
+          avatar: '/assets/testimonials/ethiopian-man-3.jpg',
           bg: '#a2bf00',
           quote:
             'ምንም ጉዞ ሳያስፈልግ ልጄ ከቤታችን ሳሎን ሆኖ ለቤተሰባችን በሚመች ሰዓት መሰረታዊ አይቲ እና ኮዲንግ በደህና ይማራል።',
@@ -623,12 +623,12 @@ export const TRANSLATIONS = {
       word2: 'ትምህርት',
       mid2: ' ለመጀመር ',
       word3: 'ዝግጁ ነዎት',
-      desc: 'ለጌም ልማት፣ ኤቲካል ሃኪንግ፣ ዌብ ልማት ወይም መሰረታዊ አይቲ ዛሬውኑ በሚመችዎት ሰዓትና ቦታ ይመዝገቡ።',
+      desc: 'ለጌም ዴቬሎፕመንት፣ ኤቲካል ሃኪንግ፣ ዌብ ዴቬሎፕመንት ወይም መሰረታዊ አይቲ ዛሬውኑ በሚመችዎት ሰዓትና ቦታ ይመዝገቡ።',
       button: 'አሁን ይመዝገቡ',
     },
     footer: {
       tagline:
-        '100% በቀጥታ በኦንላይን የሚሰጡ የጌም ልማት፣ ኤቲካል ሃኪንግ፣ ዌብ ልማት እና መሰረታዊ አይቲ ክፍሎች — በሚመችዎት ሰዓትና ቦታ።',
+        '100% በቀጥታ በኦንላይን የሚሰጡ የጌም ዴቬሎፕመንት፣ ኤቲካል ሃኪንግ፣ ዌብ ዴቬሎፕመንት እና መሰረታዊ አይቲ ክፍሎች — በሚመችዎት ሰዓትና ቦታ።',
       tracksTitle: 'የኦንላይን ኮርሶች',
       academyTitle: 'ፈጣን ሊንኮች',
       copyright: 'Zero Learnings። መብቱ በህግ የተጠበቀ ነው።',
