@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <!-- Homepage -->
+  <url>
+    <loc>https://zerolearnings.site/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zerolearnings.site/"/>
+    <xhtml:link rel="alternate" hreflang="am" href="https://zerolearnings.site/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zerolearnings.site/"/>
+  </url>
+
+  <!-- Courses anchor -->
+  <url>
+    <loc>https://zerolearnings.site/#courses</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Pricing / Admissions anchor -->
+  <url>
+    <loc>https://zerolearnings.site/#admissions</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Testimonials anchor -->
+  <url>
+    <loc>https://zerolearnings.site/#testimonial</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Contact anchor -->
+  <url>
+    <loc>https://zerolearnings.site/#contact</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+</urlset>
